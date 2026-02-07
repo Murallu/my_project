@@ -12,7 +12,7 @@ count.o: count.c
 
 delete.o: delete.c
 	$(CC) -c delete.c
-	
+
 generate.o: generate.c
 	$(CC) -c generate.c
 
@@ -36,4 +36,4 @@ stud_add.o: stud_add.c
 
 clean: 
 		@echo "cleaning up..."
-		em -f *.o exe
+		del -f *.o exe
